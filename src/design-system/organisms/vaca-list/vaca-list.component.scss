@@ -1,0 +1,16 @@
+:host {
+  display: block;
+}
+
+.vaca-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: var(--space-5);
+}
+
+@media (max-width: 640px) {
+  .vaca-list {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}

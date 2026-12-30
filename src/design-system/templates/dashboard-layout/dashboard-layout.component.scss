@@ -1,0 +1,34 @@
+:host {
+  display: block;
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+.layout__body {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+}
+
+.layout__main {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-8) var(--space-6);
+}
+
+@media (max-width: 900px) {
+  .layout__main {
+    padding: var(--space-6) var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .layout__main {
+    padding: var(--space-4) var(--space-3) var(--space-8);
+  }
+}
