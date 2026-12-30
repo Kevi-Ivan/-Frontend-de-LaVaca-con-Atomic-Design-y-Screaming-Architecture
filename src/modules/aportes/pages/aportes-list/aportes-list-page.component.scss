@@ -1,0 +1,11 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.aportes-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
