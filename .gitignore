@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+
+# Build
+dist/
+out-tsc/
+.angular/
+
+# IDE / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Variables de entorno locales
+.env.local
