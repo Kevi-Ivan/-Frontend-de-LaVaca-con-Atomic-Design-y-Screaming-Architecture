@@ -1,0 +1,36 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.vaca-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.vaca-progress__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.vaca-progress__amount {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.vaca-progress__goal {
+  color: var(--color-text-muted);
+}
+
+.vaca-progress__percent {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.vaca-progress__percent.is-complete {
+  color: var(--color-success);
+}
